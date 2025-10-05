@@ -1,0 +1,9 @@
+# Archivos de build y temporales
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.suo
+
+# Carpetas de Visual Studio y Resharper
+.vs/
+.idea/

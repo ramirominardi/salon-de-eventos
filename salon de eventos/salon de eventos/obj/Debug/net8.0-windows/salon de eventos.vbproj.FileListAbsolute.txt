@@ -1,0 +1,16 @@
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\bin\Debug\net8.0-windows\salon de eventos.exe
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\bin\Debug\net8.0-windows\salon de eventos.deps.json
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\bin\Debug\net8.0-windows\salon de eventos.runtimeconfig.json
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\bin\Debug\net8.0-windows\salon de eventos.dll
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\bin\Debug\net8.0-windows\salon de eventos.pdb
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon_de_eventos.Form1.resources
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.vbproj.GenerateResource.cache
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.AssemblyInfoInputs.cache
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.AssemblyInfo.vb
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.vbproj.CoreCompileInputs.cache
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.dll
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\refint\salon de eventos.dll
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.pdb
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\salon de eventos.genruntimeconfig.cache
+C:\Users\ramiro\OneDrive\github\salon de eventos\salon de eventos\salon de eventos\obj\Debug\net8.0-windows\ref\salon de eventos.dll
